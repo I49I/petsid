@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pets list</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Pets</h1>
+    <p id="meta"></p>
+  </header>
+  <main id="cards" class="grid"></main>
+
+  <template id="card-tpl">
+    <article class="card">
+      <h2 class="name"></h2>
+      <p class="value"></p>
+      <p class="id small"></p>
+      <p class="added small"></p>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
